@@ -40,7 +40,7 @@ namespace ClassTypesNr2
 
     //Kas sealed on õigesti kasutatud?
     //Ei sest sealed classe ei saa pärida
-    sealed class Boss : Enemy
+    class Boss : Enemy
     {
         public void SpecialAttack()
         {
